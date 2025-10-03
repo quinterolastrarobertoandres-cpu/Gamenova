@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameNova - Tu Portal Gamer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/carousel.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Logo temporal */
+        .logo-img {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(45deg, #6c63ff, #00d4ff);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 10px;
+            font-weight: bold;
+            color: white;
+            font-size: 14px;
+        }
+        
+        /* Plataformas */
+        .platforms {
+            display: flex;
+            gap: 8px;
+            margin: 10px 0;
+        }
+        
+        .platform {
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.7rem;
+            font-weight: bold;
+        }
+        
+        .platform.pc { background: #107c10; color: white; }
+        .platform.ps5 { background: #006fcd; color: white; }
+        .platform.xbox { background: #107c10; color: white; }
+        .platform.switch { background: #e60012; color: white; }
+        
+        .game-price {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #00cc99;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <div class="logo-img">GN</div>
+                <span>GameNova</span>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="#news">Noticias</a></li>
+                    <li><a href="#games">Juegos</a></li>
+                    <li><a href="#forum">Foro</a></li>
+                    <li><a href="#stores">Tiendas</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <button class="btn-login">Iniciar Sesión</button>
+                <button class="btn-register">Registrarse</button>
+            </div>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Bienvenido a <span class="highlight">GameNova</span></h1>
+            <p class="hero-subtitle">Tu portal definitivo para noticias, comunidad y descubrimiento de videojuegos</p>
+            <button class="btn-primary">Explorar Juegos</button>
+        </div>
+        <div class="hero-background">
+            <div class="particles"></div>
+        </div>
+    </section>
+
+    <!-- Carrusel 3D de Juegos -->
+    <section class="carousel-section">
+        <h2 class="section-title">Juegos Destacados</h2>
+        <div class="carousel-container">
+            <div class="carousel">
+                <!-- Kingdom Come: Deliverance 2 -->
+                <div class="carousel-item active">
+                    <div class="game-card">
+                        <div class="game-image">
+                            <img src="https://static0.gamerantimages.com/wordpress/wp-content/uploads/2025/01/kingdom-come-deliverance-2-key-art.jpg" alt="Kingdom Come: Deliverance 2">
+                        </div>
+                        <div class="game-info">
+                            <h3>Kingdom Come: Deliverance 2</h3>
+                            <p>La secuela del aclamado RPG histórico. Vive una épica aventura medieval con combates realistas y una narrativa profunda.</p>
+                            <div class="platforms">
+                                <span class="platform pc">PC</span>
+                                <span class="platform ps5">PS5</span>
+                                <span class="platform xbox">Xbox</span>
+                            </div>
+                            <div class="game-price">$59.99</div>
+                            <div class="game-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <button class="btn-game">Ver en Steam</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Donkey Kong Bananza -->
+                <div class="carousel-item">
+                    <div class="game-card">
+                        <div class="game-image">
+                            <img src="https://cdn.wccftech.com/wp-content/uploads/2025/04/WCCFdonkeykongbananza1.jpg" alt="Donkey Kong Bananza">
+                        </div>
+                        <div class="game-info">
+                            <h3>Donkey Kong Bananza</h3>
+                            <p>Nueva aventura del gorila más famoso con gráficos mejorados, nuevos mundos y mecánicas de juego innovadoras.</p>
+                            <div class="platforms">
+                                <span class="platform switch">Switch</span>
+                            </div>
+                            <div class="game-price">$49.99</div>
+                            <div class="game-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <button class="btn-game">Ver Detalles</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Clair Obscur: Expedition 33 -->
+                <div class="carousel-item">
+                    <div class="game-card">
+                        <div class="game-image">
+                            <img src="https://static0.gamerantimages.com/wordpress/wp-content/uploads/2024/06/clair-obscure-expedition-33-announcement.jpg" alt="Clair Obscur: Expedition 33">
+                        </div>
+                        <div class="game-info">
+                            <h3>Clair Obscur: Expedition 33</h3>
+                            <p>RPG táctico con combates por turnos en un mundo steampunk. Personaliza tu equipo y desentraña misterios ancestrales.</p>
+                            <div class="platforms">
+                                <span class="platform pc">PC</span>
+                                <span class="platform ps5">PS5</span>
+                                <span class="platform xbox">Xbox</span>
+                            </div>
+                            <div class="game-price">$54.99</div>
+                            <div class="game-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <button class="btn-game">Ver en Steam</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Split Fiction -->
+                <div class="carousel-item">
+                    <div class="game-card">
+                        <div class="game-image">
+                            <img src="https://i.ytimg.com/vi/fcwngWPXQtg/maxresdefault.jpg" alt="Split Fiction">
+                        </div>
+                        <div class="game-info">
+                            <h3>Split Fiction</h3>
+                            <p>Shooter en primera persona con mecánicas de realidad alternativa. Tus decisiones crean ramas narrativas únicas.</p>
+                            <div class="platforms">
+                                <span class="platform pc">PC</span>
+                                <span class="platform ps5">PS5</span>
+                                <span class="platform xbox">Xbox</span>
+                            </div>
+                            <div class="game-price">$39.99</div>
+                            <div class="game-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <button class="btn-game">Ver en Steam</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mario Kart World -->
+                <div class="carousel-item">
+                    <div class="game-card">
+                        <div class="game-image">
+                            <img src="https://static0.gamerantimages.com/wordpress/wp-content/uploads/2025/05/mario-kart-world-press-image-1.jpg" alt="Mario Kart World">
+                        </div>
+                        <div class="game-info">
+                            <h3>Mario Kart World</h3>
+                            <p>La edición definitiva de Mario Kart con todos los circuitos clásicos, nuevos mundos y modos de juego online.</p>
+                            <div class="platforms">
+                                <span class="platform switch">Switch</span>
+                            </div>
+                            <div class="game-price">$59.99</div>
+                            <div class="game-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <button class="btn-game">Ver Detalles</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Final Fantasy VII Rebirth -->
+                <div class="carousel-item">
+                    <div class="game-card">
+                        <div class="game-image">
+                            <img src="https://fyre.cdn.sewest.net/ffvii-hub/647875af98774a5fd6673674/ffhub-social-share-2x-1--AFohUebDz.jpg" alt="Final Fantasy VII Rebirth">
+                        </div>
+                        <div class="game-info">
+                            <h3>Final Fantasy VII Rebirth</h3>
+                            <p>La segunda parte del remake del clásico de PS1. Explora mundos expansivos y vive una historia emocionante.</p>
+                            <div class="platforms">
+                                <span class="platform ps5">PS5</span>
+                            </div>
+                            <div class="game-price">$69.99</div>
+                            <div class="game-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <button class="btn-game">Ver en PS Store</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control prev">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="carousel-control next">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- Sección de Noticias -->
+    <section id="news" class="news-section">
+        <div class="container">
+            <h2 class="section-title">Ultimas Noticias</h2>
+            <div class="news-grid" id="news-container">
+                <!-- Las noticias se cargarán dinámicamente -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Foro -->
+    <section id="forum" class="forum-section">
+        <div class="container">
+            <h2 class="section-title">Foro de Discusion</h2>
+            <div class="forum-container">
+                <div class="forum-header">
+                    <h3>Temas Populares</h3>
+                    <button class="btn-primary" id="new-topic-btn">Nuevo Tema</button>
+                </div>
+                <div class="topics-list" id="topics-container">
+                    <!-- Los temas se cargarán dinámicamente -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Tiendas -->
+    <section id="stores" class="stores-section">
+        <div class="container">
+            <h2 class="section-title">Enlaces a Tiendas</h2>
+            <div class="stores-grid">
+                <div class="store-card">
+                    <div class="store-icon steam">
+                        <i class="fab fa-steam"></i>
+                    </div>
+                    <h3>Steam</h3>
+                    <p>La plataforma de juegos más grande del mundo</p>
+                    <a href="https://store.steampowered.com" target="_blank" class="btn-store">Visitar Steam</a>
+                </div>
+                <div class="store-card">
+                    <div class="store-icon epic">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>Epic Games</h3>
+                    <p>Juegos gratuitos semanales y exclusivos</p>
+                    <a href="https://www.epicgames.com/store" target="_blank" class="btn-store">Visitar Epic</a>
+                </div>
+                <div class="store-card">
+                    <div class="store-icon gog">
+                        <i class="fas fa-compact-disc"></i>
+                    </div>
+                    <h3>GOG</h3>
+                    <p>Juegos sin DRM y clásicos</p>
+                    <a href="https://www.gog.com" target="_blank" class="btn-store">Visitar GOG</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <div class="logo-img">GN</div>
+                        <span>GameNova</span>
+                    </div>
+                    <p>Tu portal definitivo para el mundo gamer. Noticias, comunidad y descubrimiento en un solo lugar.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rapidos</h4>
+                    <ul>
+                        <li><a href="#home">Inicio</a></li>
+                        <li><a href="#news">Noticias</a></li>
+                        <li><a href="#games">Juegos</a></li>
+                        <li><a href="#forum">Foro</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Conectate</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-twitch"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 GameNova. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal para nuevo tema del foro -->
+    <div class="modal" id="topic-modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Crear Nuevo Tema</h2>
+            <form id="topic-form">
+                <div class="form-group">
+                    <label for="topic-title">Título</label>
+                    <input type="text" id="topic-title" required>
+                </div>
+                <div class="form-group">
+                    <label for="topic-content">Contenido</label>
+                    <textarea id="topic-content" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Publicar Tema</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/carousel.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
+<!-- Modal de Registro -->
+<div class="modal" id="register-modal">
+    <div class="modal-content">
+        <span class="close" data-modal="register-modal">&times;</span>
+        <h2>Crear Cuenta</h2>
+        <form id="register-form">
+            <div class="form-group">
+                <label for="register-username">Nombre de Usuario</label>
+                <input type="text" id="register-username" required minlength="3">
+                <small>Mínimo 3 caracteres</small>
+            </div>
+            <div class="form-group">
+                <label for="register-email">Email</label>
+                <input type="email" id="register-email" required>
+            </div>
+            <div class="form-group">
+                <label for="register-password">Contraseña</label>
+                <input type="password" id="register-password" required minlength="6">
+                <small>Mínimo 6 caracteres</small>
+            </div>
+            <div class="form-group">
+                <label for="register-confirm-password">Confirmar Contraseña</label>
+                <input type="password" id="register-confirm-password" required>
+            </div>
+            <button type="submit" class="btn-primary" id="register-submit">
+                <span class="btn-text">Registrarse</span>
+                <div class="btn-loading" style="display: none;">
+                    <i class="fas fa-spinner fa-spin"></i> Creando cuenta...
+                </div>
+            </button>
+        </form>
+        <p class="auth-switch">¿Ya tienes cuenta? <a href="#" id="switch-to-login">Inicia sesión aquí</a></p>
+    </div>
+</div>
+
+<!-- Modal de Login -->
+<div class="modal" id="login-modal">
+    <div class="modal-content">
+        <span class="close" data-modal="login-modal">&times;</span>
+        <h2>Iniciar Sesión</h2>
+        <form id="login-form">
+            <div class="form-group">
+                <label for="login-username">Usuario o Email</label>
+                <input type="text" id="login-username" required>
+            </div>
+            <div class="form-group">
+                <label for="login-password">Contraseña</label>
+                <input type="password" id="login-password" required>
+            </div>
+            <button type="submit" class="btn-primary" id="login-submit">
+                <span class="btn-text">Iniciar Sesión</span>
+                <div class="btn-loading" style="display: none;">
+                    <i class="fas fa-spinner fa-spin"></i> Iniciando sesión...
+                </div>
+            </button>
+        </form>
+        <p class="auth-switch">¿No tienes cuenta? <a href="#" id="switch-to-register">Regístrate aquí</a></p>
+    </div>
+</div>
+
+<!-- Modal de Perfil -->
+<div class="modal" id="profile-modal">
+    <div class="modal-content">
+        <span class="close" data-modal="profile-modal">&times;</span>
+        <h2>Mi Perfil</h2>
+        <div class="profile-info" id="profile-content">
+            <!-- El contenido se carga dinámicamente -->
+        </div>
+        <button class="btn-logout" id="logout-btn">Cerrar Sesión</button>
+    </div>
+</div>

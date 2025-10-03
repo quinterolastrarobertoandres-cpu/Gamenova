@@ -1,0 +1,247 @@
+/* Carrusel 3D - VERSIÓN CORREGIDA */
+.carousel-section {
+    padding: 80px 0;
+    background-color: var(--dark-color);
+    position: relative;
+    overflow: hidden;
+}
+
+.carousel-container {
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto;
+    perspective: 1000px;
+    height: 500px;
+}
+
+.carousel {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    transform-style: preserve-3d;
+    transition: transform 0.8s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.carousel-item {
+    position: absolute;
+    width: 70%;
+    height: 100%;
+    left: 15%;
+    top: 0;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    transition: transform 0.8s cubic-bezier(0.65, 0, 0.35, 1), opacity 0.8s ease;
+    opacity: 0.5;
+    transform-style: preserve-3d;
+}
+
+/* ESTADOS CORREGIDOS DEL CAROUSEL */
+.carousel-item.active {
+    opacity: 1;
+    transform: translateZ(0) scale(1) rotateY(0);
+    z-index: 10;
+}
+
+.carousel-item.prev {
+    opacity: 0.7;
+    transform: translateX(-40%) scale(0.9) rotateY(30deg) translateZ(-100px);
+    z-index: 5;
+}
+
+.carousel-item.next {
+    opacity: 0.7;
+    transform: translateX(40%) scale(0.9) rotateY(-30deg) translateZ(-100px);
+    z-index: 5;
+}
+
+/* ELIMINAR LAS CLASES .slide QUE CAUSAN CONFLICTO */
+.slide, .slide.left, .slide.right {
+    display: none; /* Esto elimina el enfoque conflictivo */
+}
+
+.game-card {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: var(--box-shadow);
+    border: 1px solid rgba(108, 99, 255, 0.3);
+}
+
+/* Imagen de fondo */
+.game-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.game-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.game-card:hover .game-image img {
+    transform: scale(1.05);
+    filter: brightness(0.9);
+}
+
+/* Overlay degradado */
+.game-card::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    background: linear-gradient(180deg, transparent, rgba(0,0,0,0.9));
+    z-index: 2;
+}
+
+/* Contenido de texto */
+.game-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 3;
+    padding: 20px;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+}
+
+.game-info h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    font-family: var(--font-primary);
+    color: #fff;
+}
+
+.game-info p {
+    color: #ddd;
+    margin-bottom: 15px;
+    flex-grow: 1;
+}
+
+.game-rating {
+    margin-bottom: 15px;
+    color: var(--warning-color);
+}
+
+.btn-game {
+    background: linear-gradient(45deg, var(--primary-color), var(--accent-color));
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: var(--border-radius);
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    align-self: flex-start;
+}
+
+.btn-game:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(108, 99, 255, 0.3);
+}
+
+.carousel-control {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(108, 99, 255, 0.2);
+    border: 1px solid rgba(108, 99, 255, 0.5);
+    color: var(--light-color);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 20;
+    transition: var(--transition);
+    backdrop-filter: blur(5px);
+}
+
+.carousel-control:hover {
+    background: rgba(108, 99, 255, 0.4);
+    transform: translateY(-50%) scale(1.1);
+}
+
+.carousel-control.prev {
+    left: 5%;
+}
+
+.carousel-control.next {
+    right: 5%;
+}
+
+/* Indicadores del carrusel */
+.carousel-indicators {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    gap: 10px;
+}
+
+.carousel-indicator {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: rgba(108, 99, 255, 0.3);
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.carousel-indicator.active {
+    background-color: var(--primary-color);
+    transform: scale(1.2);
+}
+
+/* Responsive para el carrusel */
+@media (max-width: 768px) {
+    .carousel {
+        height: 400px;
+    }
+    
+    .carousel-item {
+        width: 85%;
+        left: 7.5%;
+    }
+    
+    .carousel-control {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .carousel-control.prev {
+        left: 2%;
+    }
+    
+    .carousel-control.next {
+        right: 2%;
+    }
+}
+
+@media (max-width: 576px) {
+    .carousel {
+        height: 350px;
+    }
+    
+    .game-info h3 {
+        font-size: 1.3rem;
+    }
+    
+    .game-info p {
+        font-size: 0.9rem;
+    }
+}
